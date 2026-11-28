@@ -1,0 +1,14 @@
+{
+  "run_id": "20261128T132425083367Z_seed2026",
+  "request_trace_classification": "SYNTHETIC_GENERATED",
+  "grid_signal_classification": "SYNTHETIC_COUNTERFACTUAL",
+  "gpu_profile_classification": "SYNTHETIC_PROXY_NOT_HARDWARE_MEASURED",
+  "external_inputs": {},
+  "synthetic_components": [
+    "GPU performance profiles unless a user calibration CSV is supplied",
+    "regional carbon intensity unless UK national CI JSON is supplied",
+    "forecast noise and request failures"
+  ],
+  "stale_metadata_policy": "This file is overwritten on every run; an empty external_inputs object means no external source was used.",
+  "scientific_boundary": "Observed Azure trace and UK national CI, when supplied, are rescaled counterfactual inputs and are not synchronized site-level datacenter measurements."
+}

@@ -1,0 +1,6 @@
+prompt
+"Explain the difference between prefill and decode in LLM inference in 100 words."
+"Summarize the role of KV cache in autoregressive language-model serving."
+"Give three ways to reduce GPU inference energy while respecting latency limits."
+"Explain p95 and p99 latency with a short numerical example."
+"Describe why carbon intensity varies by time and electricity region."

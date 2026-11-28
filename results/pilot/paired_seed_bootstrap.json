@@ -1,0 +1,11 @@
+{
+  "measure": "SYNTHETIC_SCENARIO_PAIRED_SEED_BOOTSTRAP",
+  "n_seeds": 10,
+  "mean_savings_pct": 1.8482423792958755,
+  "ci_95_low_pct": 1.7967135974588615,
+  "ci_95_high_pct": 1.90602734217701,
+  "interpretation": "Bootstrap interval across simulated seeds, NOT field-measured uncertainty or real-datacenter performance.",
+  "seed_count_target": 10,
+  "sensitivity_request_cap": 150,
+  "run_id": "20261128T132425083367Z_seed2026"
+}

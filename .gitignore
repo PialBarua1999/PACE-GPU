@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.env
+*.token
+.ipynb_checkpoints/
+data/real_downloads/*
+!data/real_downloads/.gitkeep
+*.log
+.DS_Store

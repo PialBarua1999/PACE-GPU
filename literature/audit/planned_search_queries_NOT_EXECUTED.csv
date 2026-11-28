@@ -1,0 +1,10 @@
+query_id,search_string,source,actual_search_date,returned_count,status
+1,"(""carbon-aware"" OR ""carbon-efficient"") AND GPU AND inference AND latency",Public web/IEEE Xplore (as claimed),MISSING,UNKNOWN,PLANNED_NOT_EXECUTED
+2,LLM serving carbon scheduling SLO tail latency,Public web/IEEE Xplore (as claimed),MISSING,UNKNOWN,PLANNED_NOT_EXECUTED
+3,heterogeneous GPU carbon inference optimization MILP,Public web/IEEE Xplore (as claimed),MISSING,UNKNOWN,PLANNED_NOT_EXECUTED
+4,energy-aware LLM inference dynamic batching queue,Public web/IEEE Xplore (as claimed),MISSING,UNKNOWN,PLANNED_NOT_EXECUTED
+5,prefill decode KV cache GPU routing carbon,Public web/IEEE Xplore (as claimed),MISSING,UNKNOWN,PLANNED_NOT_EXECUTED
+6,spatio temporal datacenter GPU inference carbon,Public web/IEEE Xplore (as claimed),MISSING,UNKNOWN,PLANNED_NOT_EXECUTED
+7,GPU inference DVFS power prediction latency,Public web/IEEE Xplore (as claimed),MISSING,UNKNOWN,PLANNED_NOT_EXECUTED
+8,average marginal carbon intensity GPU workloads,Public web/IEEE Xplore (as claimed),MISSING,UNKNOWN,PLANNED_NOT_EXECUTED
+IEEE_EXPORT,Original IEEE Xplore export,IEEE Xplore,MISSING,UNKNOWN,FILE_NOT_PROVIDED

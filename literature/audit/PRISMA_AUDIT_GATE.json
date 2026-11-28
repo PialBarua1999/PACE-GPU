@@ -1,0 +1,14 @@
+{
+  "claimed_search_records": 46,
+  "verified_original_search_records": 0,
+  "claimed_included_studies": 21,
+  "verified_full_text_inclusions": 0,
+  "candidate_bibliography_entries": 36,
+  "actually_executed_search_queries": 0,
+  "planned_queries": 8,
+  "source_export_available": false,
+  "prisma_publishable": false,
+  "systematic_review_findings_releasable": false,
+  "gate_reason": "Original dated search exports, dedup log, two-stage screening, full-text inclusion decisions, and extracted effect sizes absent; 46/21 are draft claims, not audited PRISMA outcomes.",
+  "evidence_type": "USER_SUPPLIED_BIBLIOGRAPHIC_CANDIDATES_NOT_INDEPENDENTLY_VERIFIED"
+}

@@ -1,0 +1,11 @@
+{
+  "dataset": "Microsoft Azure Public LLM Inference Trace (2023 code trace)",
+  "source_url": "https://raw.githubusercontent.com/Azure/AzurePublicDataset/master/data/AzureLLMInferenceTrace_code.csv",
+  "source_page": "https://github.com/Azure/AzurePublicDataset/blob/master/AzureLLMInferenceDataset2023.md",
+  "license": "CC-BY attribution; cite the source dataset and Splitwise paper as directed by the dataset page",
+  "included_content": "First 20 data rows from the publicly viewable official CSV; this is a small source excerpt, not the complete trace",
+  "rows": 20,
+  "sha256_excerpt": "45bc410827d33c111bec98baa5a1ae862de516407d865ce43529cfca80f81081",
+  "note": "Included only to validate the parser against authentic published column names and real timestamp/token values. Not used as a research result.",
+  "source_date_note": "Dataset documentation states collection on 2023-11-11, while the visible raw CSV excerpt timestamps start on 2023-11-16. Verify with maintainers before relying on the calendar date."
+}

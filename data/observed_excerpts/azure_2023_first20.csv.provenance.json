@@ -1,0 +1,8 @@
+{
+  "file": "azure_2023_first20.csv",
+  "sha256_of_local_bytes": "45bc410827d33c111bec98baa5a1ae862de516407d865ce43529cfca80f81081",
+  "source_url": "https://github.com/Azure/AzurePublicDataset/blob/master/data/AzureLLMInferenceTrace_code.csv",
+  "accessed_at_utc": "2026-11-28T10:19:30.760492+00:00",
+  "data_classification": "PUBLIC_SOURCE_EXCERPT_20_ROWS",
+  "notes": "Transferred from earlier prototype; hash covers local excerpt, not a verified full upstream snapshot. Not used for measured GPU calibration."
+}

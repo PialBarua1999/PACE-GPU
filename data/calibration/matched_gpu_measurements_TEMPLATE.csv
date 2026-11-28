@@ -1,0 +1,7 @@
+gpu,ai_model,precision,batch_size,active_power_w,idle_power_w,prefill_tokens_per_s,decode_tokens_per_s,observed_p99_e2e_ms,source_url,raw_source_sha256,power_method,latency_method,vram_gb,kv_gb_per_token
+NVIDIA T4,,,,,,,,,,,,,,
+NVIDIA L4,,,,,,,,,,,,,,
+NVIDIA A100,,,,,,,,,,,,,,
+NVIDIA H100,,,,,,,,,,,,,,
+NVIDIA B200,,,,,,,,,,,,,,
+AMD MI300X,,,,,,,,,,,,,,

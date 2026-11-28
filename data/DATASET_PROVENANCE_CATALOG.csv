@@ -1,0 +1,7 @@
+source_id,original_url,data_type,local_status,matched_gpu_power_latency,usage_and_limitations
+Azure_2023,https://github.com/Azure/AzurePublicDataset/blob/master/data/AzureLLMInferenceTrace_code.csv,OBSERVED_INFERENCE_REQUEST_TRACE,20_ROW_CODE_TRACE_EXCERPT_INCLUDED,NO,Azure sample is actual request data but no watts or p99 hardware latency
+Open_Telco,https://huggingface.co/datasets/emolero/open-telco-energy-logs,MEASURED_AGGREGATE_H100_ENERGY,DOWNLOAD_SCRIPT_READY_NOT_DOWNLOADED,NO,Measured H100 aggregates not six GPU matched data
+Lead_Green,https://huggingface.co/datasets/leadgreen/green-token-index,SECONDARY_ENERGY_INDEX,DOWNLOAD_SCRIPT_READY_NOT_DOWNLOADED,NO,Published index is not raw power telemetry
+ML_ENERGY_v3,https://huggingface.co/datasets/ml-energy/benchmark-v3,MEASURED_H100_B200_INFERENCE_RUNS,GATED_USER_ACCESS_REQUIRED,PARTIAL_POSSIBLE,Requires user login authorization and same model precision batch inspection
+UK_Carbon_API,https://api.carbonintensity.org.uk/,OBSERVED_UK_GRID_AVERAGE_AND_FORECAST,DOWNLOAD_SCRIPT_READY_NOT_DOWNLOADED,NO,Not the original location or power source of Azure request trace and not marginal dispatch factor
+Synthetic_PACE,local_generator,MODELLED_INFERENCE_AND_REGIONAL_CARBON,GENERATED_IN_MAIN_EXPERIMENT,NO,Main demonstration uses illustrative parameters and no live telemetry

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pace-gpu-research-laboratory"
+version = "0.5.0"
+description = "Auditable request-level carbon-aware GPU scheduling research laboratory"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "PACE-GPU Research Project"}]
+dependencies = ["numpy>=2.2,<3", "pandas>=2.2,<4", "matplotlib>=3.9,<4", "scipy>=1.15,<2", "tabulate>=0.9,<1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+pace-gpu = "pacegpu.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pacegpu*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
